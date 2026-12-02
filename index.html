@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>School Calendar — personal script</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 680px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
+  h1 { font-size: 1.6em; } h2 { font-size: 1.2em; margin-top: 2em; }
+</style>
+</head>
+<body>
+<h1>School Calendar</h1>
+<p>School Calendar is a private Google Apps Script used by a single person (the owner of this page) for personal family organisation. It is not offered to the public.</p>
+<p>Every 15 minutes it checks the owner's own Gmail for messages from their child's kindergarten and school, finds dates of events (trips, holidays, meetings, deadlines) and adds them to the owner's own Google Calendar.</p>
+
+<h2 id="privacy">Privacy policy</h2>
+<ul>
+  <li><strong>Who uses it:</strong> only the owner, in their own Google account.</li>
+  <li><strong>What it reads:</strong> only emails from the kindergarten and school senders configured in the script, plus their PDF attachments.</li>
+  <li><strong>What it does with the data:</strong> sends the text of those emails to the Anthropic Claude API to extract event dates, then creates events in the owner's Google Calendar and labels the processed emails.</li>
+  <li><strong>What it stores:</strong> only the IDs of already processed emails, inside the script's own settings, so that events are not duplicated.</li>
+  <li><strong>Sharing:</strong> data is not sold, shared or used for any other purpose. No other Google user data is accessed.</li>
+  <li><strong>Contact:</strong> via the GitHub profile <a href="https://github.com/McSiMusic">McSiMusic</a>.</li>
+</ul>
+
+<h2 id="terms">Terms of use</h2>
+<p>This is a personal tool provided as is, for the owner's own use only.</p>
+</body>
+</html>
